@@ -25,20 +25,6 @@ export default function Navbar() {
             >
               Shop
             </Link>
-
-            <Link
-              href="/categories"
-              className="text-slate-700 font-medium text-2xl hover:text-[#0056A6] transition"
-            >
-              Categories
-            </Link>
-
-            <Link
-              href="/prescriptions"
-              className="text-slate-700 font-medium text-2xl hover:text-[#0056A6] transition"
-            >
-              Prescriptions
-            </Link>
           </nav>
         </div>
 
