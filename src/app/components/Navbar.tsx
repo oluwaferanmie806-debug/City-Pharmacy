@@ -20,7 +20,7 @@ export default function Navbar() {
           {/* Navigation */}
           <nav className="hidden md:flex items-center gap-10">
             <Link
-              href="/"
+              href="/shop"
               className="text-[#0056A6] font-semibold text-2xl border-b-[3px] border-[#0056A6] pb-1"
             >
               Shop

@@ -148,68 +148,19 @@ export default function ShopDetailsPage() {
                 </button>
               </div>
             </div>
-
-            {/* Safety */}
-            <div className="mt-8 bg-blue-50 p-5 rounded-xl border">
-              <h3 className="font-semibold text-blue-700">
-                Verified by Pharmacists
-              </h3>
-
-              <p className="text-sm text-gray-600 mt-2">
-                Every order is reviewed by our clinical team for safety and
-                medication interactions.
-              </p>
-            </div>
           </div>
         </div>
 
         {/* Tabs */}
         <div className="mt-16">
-          <div className="flex gap-8 border-b overflow-x-auto">
-            {["description", "usage", "side-effects", "warnings"].map((tab) => (
-              <button
-                key={tab}
-                onClick={() => setActiveTab(tab)}
-                className={`pb-4 capitalize whitespace-nowrap ${
-                  activeTab === tab
-                    ? "text-blue-700 border-b-2 border-blue-700"
-                    : "text-gray-500"
-                }`}
-              >
-                {tab.replace("-", " ")}
-              </button>
-            ))}
-          </div>
+          <p className="text-xl font-bold mb-8">Product Details</p>
 
           <div className="bg-white mt-6 p-6 rounded-xl border">
-            {activeTab === "description" && (
-              <p className="text-gray-600 leading-8">
-                Amoxicillin is a penicillin antibiotic used to fight bacterial
-                infections including pneumonia, bronchitis, ear infections and
-                urinary tract infections.
-              </p>
-            )}
-
-            {activeTab === "usage" && (
-              <p className="text-gray-600 leading-8">
-                Take exactly as prescribed by your healthcare provider. Complete
-                the full treatment course.
-              </p>
-            )}
-
-            {activeTab === "side-effects" && (
-              <ul className="list-disc ml-6 text-gray-600 space-y-2">
-                <li>Nausea</li>
-                <li>Diarrhea</li>
-                <li>Skin rash</li>
-              </ul>
-            )}
-
-            {activeTab === "warnings" && (
-              <p className="text-red-600">
-                Do not take if you are allergic to penicillin antibiotics.
-              </p>
-            )}
+            <p className="text-gray-600 leading-8">
+              Amoxicillin is a penicillin antibiotic used to fight bacterial
+              infections including pneumonia, bronchitis, ear infections and
+              urinary tract infections.
+            </p>
           </div>
         </div>
 

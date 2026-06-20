@@ -1,5 +1,8 @@
+"use client";
+
 import Image from "next/image";
 import Navbar from "../components/Navbar";
+import { useRouter } from "next/navigation";
 
 const products = [
   {
@@ -53,6 +56,7 @@ const products = [
 ];
 
 export default function ShopPage() {
+  const router = useRouter();
   return (
     <div className="min-h-screen bg-gray-50">
       <Navbar />
@@ -167,7 +171,8 @@ export default function ShopPage() {
               {products.map((product) => (
                 <div
                   key={product.id}
-                  className="bg-white rounded-xl border overflow-hidden hover:shadow-lg transition"
+                  onClick={() => router.push(`/shop/${product.id}`)}
+                  className="bg-white rounded-xl border overflow-hidden hover:shadow-lg transition cursor-pointer"
                 >
                   <div className="relative h-60">
                     <Image
