@@ -18,12 +18,33 @@ export default function Navbar() {
           </Link>
 
           {/* Navigation */}
-          <nav className="hidden md:flex items-center gap-10">
+          <nav className="hidden md:flex items-center gap-12  ">
             <Link
               href="/shop"
               className="text-[#0056A6] font-semibold text-2xl border-b-[3px] border-[#0056A6] pb-1"
             >
+              Home
+            </Link>
+
+             <Link
+              href="/shop"
+              className="text-[#0056A6] font-semibold text-2xl border-b-[3px] border-[#0056A6] pb-1"
+            >
+              About
+            </Link>
+
+             <Link
+              href="/shop"
+              className="text-[#0056A6] font-semibold text-2xl border-b-[3px] border-[#0056A6] pb-1"
+            >
               Shop
+            </Link>
+            
+             <Link
+              href=""
+              className="text-[#0056A6] font-semibold text-2xl border-b-[3px] border-[#0056A6] pb-1"
+            >
+             Prescription
             </Link>
           </nav>
         </div>
